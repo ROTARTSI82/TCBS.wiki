@@ -1,5 +1,4 @@
-------------------------------------------------------------------------
-TOTALLY CUSTOMIZABLE BATTLE SIMULATOR
+### TOTALLY CUSTOMIZABLE BATTLE SIMULATOR
 
 By Grant Yang
 
@@ -13,10 +12,8 @@ HOW TO INSTALL AND RUN (MacOS(X) and Linux):
    2. Open the terminal
    3. Run the following commands
     
-    `cd ~/Desktop/TCBS`
-    `venv/bin/python __main__.py`
-
-Wiki: https://github.com/ROTARTSI82/TCBS/wiki
+    cd ~/Desktop/TCBS
+    venv/bin/python __main__.py
 
 TCBS is inspired by Totally Accurate Battle Simulator
 by Landfall. It uses Pygame 1.9 and Python 2.7 but
